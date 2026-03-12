@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Политика конфиденциальности — Дедлайнер</title>
+  <meta name="description" content="Политика конфиденциальности приложения Дедлайнер для iOS." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg:     #0D0C0B;
+      --bg2:    #171614;
+      --line:   rgba(255,255,255,.07);
+      --text:   #F0EAE2;
+      --muted:  #7A7268;
+      --accent: #E03D2F;
+      --gold:   #C9A96E;
+
+      --f-display: 'Playfair Display', Georgia, serif;
+      --f-body:    'DM Sans', system-ui, sans-serif;
+      --f-mono:    'DM Mono', monospace;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: var(--f-body);
+      font-weight: 300;
+      line-height: 1.7;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: .025;
+      pointer-events: none;
+      z-index: 9999;
+    }
+
+    a { color: var(--gold); text-decoration: underline; text-underline-offset: 3px; }
+    a:hover { color: var(--text); }
+
+    /* NAV */
+    nav {
+      padding: 20px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    nav .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo {
+      font-family: var(--f-display);
+      font-weight: 700;
+      font-size: 18px;
+      color: var(--text);
+      text-decoration: none;
+    }
+    .nav-logo span { color: var(--accent); }
+    .nav-back {
+      font-size: 13px;
+      color: var(--muted);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      transition: color .2s;
+    }
+    .nav-back:hover { color: var(--text); }
+
+    /* LAYOUT */
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+    /* HEADER */
+    .page-header {
+      padding: 72px 0 56px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 56px;
+    }
+    .page-eyebrow {
+      font-family: var(--f-mono);
+      font-size: 11px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+    .page-title {
+      font-family: var(--f-display);
+      font-size: clamp(36px, 6vw, 60px);
+      font-weight: 900;
+      line-height: 1.05;
+      letter-spacing: -1.5px;
+      margin-bottom: 16px;
+    }
+    .page-date {
+      font-family: var(--f-mono);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* CONTENT */
+    .content {
+      padding-bottom: 100px;
+    }
+    .content h2 {
+      font-family: var(--f-display);
+      font-size: 24px;
+      font-weight: 700;
+      letter-spacing: -.5px;
+      margin: 52px 0 16px;
+      padding-top: 52px;
+      border-top: 1px solid var(--line);
+      color: var(--text);
+    }
+    .content h2:first-child { margin-top: 0; padding-top: 0; border-top: none; }
+    .content p {
+      font-size: 16px;
+      color: #BDB7AE;
+      margin-bottom: 16px;
+    }
+    .content ul, .content ol {
+      padding-left: 0;
+      list-style: none;
+      margin-bottom: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .content li {
+      font-size: 16px;
+      color: #BDB7AE;
+      padding-left: 20px;
+      position: relative;
+    }
+    .content li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-family: var(--f-mono);
+    }
+    .content strong { color: var(--text); font-weight: 500; }
+    .content a { color: var(--gold); }
+
+    /* Highlight box */
+    .highlight {
+      background: var(--bg2);
+      border-left: 2px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .highlight p { margin: 0; }
+
+    /* FOOTER */
+    footer {
+      padding: 32px 0;
+      border-top: 1px solid var(--line);
+    }
+    footer .container {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .footer-copy { font-size: 12px; color: var(--muted); }
+    .footer-link { font-size: 13px; color: var(--muted); text-decoration: none; }
+    .footer-link:hover { color: var(--text); }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="container">
+    <a href="index.html" class="nav-logo">Дедлайнер<span>.</span></a>
+    <a href="index.html" class="nav-back">← На главную</a>
+  </div>
+</nav>
+
+<div class="container">
+  <header class="page-header">
+    <div class="page-eyebrow">Юридические документы</div>
+    <h1 class="page-title">Политика конфиденциальности</h1>
+    <div class="page-date">Последнее обновление: 12 марта 2026 г.</div>
+  </header>
+
+  <div class="content">
+
+    <div class="highlight">
+      <p>Настоящая Политика конфиденциальности объясняет, как приложение <strong>Дедлайнер</strong> обрабатывает ваши данные. Мы придерживаемся принципа минимального сбора данных: вся информация хранится локально на вашем устройстве и, по желанию, в вашем личном аккаунте iCloud.</p>
+    </div>
+
+    <h2>1. Данные, которые мы не собираем</h2>
+    <p>Приложение <strong>не</strong>:</p>
+    <ul>
+      <li>Требует регистрации или входа в аккаунт</li>
+      <li>Собирает имя, адрес электронной почты или иные персональные данные</li>
+      <li>Использует аналитику, отчёты об ошибках или рекламные SDK</li>
+      <li>Отслеживает ваше поведение или паттерны использования</li>
+      <li>Продаёт или передаёт ваши данные третьим лицам в маркетинговых целях</li>
+    </ul>
+
+    <h2>2. Данные на вашем устройстве</h2>
+    <p>Все данные, которые вы создаёте в Приложении (записи, дедлайны, категории, фотографии, заметки), хранятся локально на устройстве с помощью фреймворка Apple SwiftData. Эти данные не покидают устройство, если вы не включите синхронизацию с iCloud или не воспользуетесь функцией экспорта.</p>
+
+    <h2>3. Синхронизация с iCloud (по желанию)</h2>
+    <p>Если вы включите синхронизацию с iCloud в настройках, ваши данные будут синхронизироваться через сервис Apple CloudKit с вашим личным аккаунтом iCloud. Эти данные привязаны к вашему Apple ID и регулируются <a href="https://www.apple.com/ru/legal/privacy/" target="_blank">Политикой конфиденциальности Apple</a>. Мы не имеем доступа к вашим данным в iCloud.</p>
+
+    <h2>4. Голосовой ввод и обработка ИИ</h2>
+    <p>В Приложении есть функция голосового ввода. При её использовании:</p>
+    <ul>
+      <li>Голосовая запись создаётся локально и передаётся выбранному AI-провайдеру для расшифровки и разбора</li>
+      <li>Аудиозапись и распознанный текст отправляются провайдеру</li>
+      <li>Мы не храним и не записываем ваши голосовые данные</li>
+    </ul>
+    <p>Доступные AI-провайдеры и их политики конфиденциальности:</p>
+    <ul>
+      <li><strong>Groq</strong> (по умолчанию): <a href="https://groq.com/privacy-policy/" target="_blank">groq.com/privacy-policy</a></li>
+      <li><strong>OpenAI</strong>: <a href="https://openai.com/policies/privacy-policy" target="_blank">openai.com/policies/privacy-policy</a></li>
+      <li><strong>Yandex</strong>: <a href="https://yandex.ru/legal/confidential/" target="_blank">yandex.ru/legal/confidential</a></li>
+      <li><strong>Собственный провайдер</strong>: регулируется политикой выбранного вами сервиса</li>
+    </ul>
+    <p>Вы можете использовать собственный API-ключ любого провайдера. В этом случае вы руководствуетесь условиями вашего соглашения с этим провайдером.</p>
+
+    <h2>5. Камера и библиотека фотографий</h2>
+    <p>Приложение может прикреплять фотографии к записям. Фотографии хранятся только локально на вашем устройстве и не загружаются ни на какой сервер. Если включена синхронизация с iCloud, фотографии могут быть включены в резервную копию iCloud через инфраструктуру Apple.</p>
+
+    <h2>6. Микрофон и распознавание речи</h2>
+    <p>Доступ к микрофону используется исключительно для голосового ввода. Распознавание речи на устройстве (через Apple) может применяться для расшифровки речи перед отправкой выбранному AI-провайдеру. Аудиозаписи мы не сохраняем.</p>
+
+    <h2>7. Уведомления</h2>
+    <p>Если вы включите напоминания, Приложение создаёт локальные уведомления на вашем устройстве. Уведомления обрабатываются полностью на устройстве. Содержимое уведомлений не передаётся ни на какой сервер.</p>
+
+    <h2>8. API-ключи</h2>
+    <p>Если вы вводите API-ключ для AI-провайдера, он хранится в защищённом хранилище Keychain на вашем устройстве. Ключ никогда не передаётся нам или третьим лицам — только выбранному вами провайдеру.</p>
+
+    <h2>9. Экспорт и импорт</h2>
+    <p>Приложение позволяет экспортировать данные в форматах CSV и JSON. Файлы создаются локально на устройстве и передаются только через стандартный механизм Share Sheet iOS. Мы не имеем доступа к экспортируемым файлам.</p>
+
+    <h2>10. Дети</h2>
+    <p>Приложение не предназначено для детей младше 13 лет. Мы намеренно не собираем данные о детях.</p>
+
+    <h2>11. Изменения в политике</h2>
+    <p>Мы можем время от времени обновлять настоящую Политику. Изменения будут опубликованы на этой странице с обновлённой датой. Продолжение использования Приложения после изменений означает согласие с обновлённой Политикой.</p>
+
+    <h2>12. Контакты</h2>
+    <p>По вопросам, связанным с данной Политикой конфиденциальности, обращайтесь: <a href="mailto:shulgin.a.n@icloud.com">shulgin.a.n@icloud.com</a></p>
+
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <span class="footer-copy">© 2026 DeadlineSheet</span>
+    <a href="index.html" class="footer-link">← На главную</a>
+  </div>
+</footer>
+
+</body>
+</html>
